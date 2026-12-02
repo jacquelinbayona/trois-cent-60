@@ -1,4 +1,23 @@
-@import "font";
-@import "base";
-@import "layout";
-@import "modules/example";
+// Méthodologie : ITCSS simplifié + BEM
+//   abstracts/  tokens (variables CSS), mixins, styles de texte
+//   base/       reset, polices, éléments HTML
+//   layout/     structure de page, utilitaires
+//   components/ un fichier par composant (bloc BEM = nom du fichier)
+@use "abstracts/tokens";
+@use "base/fonts";
+@use "base/reset";
+@use "base/typography";
+@use "layout/page";
+
+@use "components/tag";
+@use "components/section-head";
+@use "components/hero-article";
+@use "components/card";
+@use "components/card-compact";
+@use "components/button";
+@use "components/share";
+@use "components/article";
+@use "components/header";
+@use "components/menu";
+@use "components/explore";
+@use "components/footer";

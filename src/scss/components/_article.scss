@@ -1,0 +1,70 @@
+@use "../abstracts" as *;
+
+// Page article : en-tête, photo, corps de texte
+.article {
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  &__title {
+    @include t-article-title;
+    text-align: center;
+    color: var(--text-primary);
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  &__meta {
+    @include t-meta;
+  }
+
+  &__figure {
+    aspect-ratio: 350 / 224.52;
+    overflow: hidden;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  // Texte courant
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    color: var(--text-primary);
+
+    p {
+      @include t-chapeau;
+    }
+
+    h2 {
+      @include t-h2;
+    }
+  }
+
+  // Introduction (sans serif, plus petite)
+  &__lead {
+    @include t-ui;
+    font-family: var(--font-sans);
+  }
+
+  // Derniers paragraphes (18 / 27)
+  &__note {
+    font-size: 18px;
+    line-height: 27px;
+
+    strong {
+      font-weight: 700;
+    }
+  }
+}

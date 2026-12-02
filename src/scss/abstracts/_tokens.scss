@@ -1,0 +1,66 @@
+@use "mixins" as *;
+
+// Variables Figma → variables CSS. Même nom que dans Figma, « / » devient « - »
+//   brand/navy  →  var(--brand-navy)      space/6  →  var(--space-6)
+// Modes : Mobile (par défaut) et Desktop (≥ 1200px), comme dans Figma.
+:root {
+  // brand
+  --brand-navy: #002344;
+  --brand-forest: #2e402a;
+  --brand-red: #e62600;
+
+  // surface
+  --surface-card: #ffffff;
+  --surface-paper: #f7f4ee;
+  --surface-rose: #ebdad4;
+
+  // text
+  --text-primary: #172a38;
+  --text-secondary: #56616a;
+
+  // border
+  --border-subtle: #d8d4cb;
+
+  // space — mode Mobile
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 8px;
+  --space-4: 12px;
+  --space-6: 16px;
+  --space-8: 24px;
+  --space-12: 32px; // pas utilisé sur les écrans mobile : valeur estimée
+  --space-16: 48px; // pas utilisé sur les écrans mobile : valeur estimée
+
+  // radius
+  --radius-none: 0;
+  --radius-control: 4px;
+  --radius-pill: 999px;
+
+  // Polices (styles de texte « 360 / … » : voir abstracts/_typography.scss)
+  --font-sans: "Test Die Grotesk C", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Kalice Trial", Georgia, "Times New Roman", serif;
+
+  // Mise en page (hors Figma)
+  --page-gutter: 20px;
+  --header-gutter: 24px;
+
+  // Animation du menu (cf. description Figma « Navigation »)
+  --menu-duration: 700ms;
+  --menu-ease: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+// space — mode Desktop
+@include up("xl") {
+  :root {
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-12: 48px;
+    --space-16: 64px;
+    --page-gutter: 64px;
+    --header-gutter: 64px;
+  }
+}

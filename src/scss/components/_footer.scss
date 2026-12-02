@@ -1,0 +1,57 @@
+@use "../abstracts" as *;
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-6);
+  background: var(--surface-paper);
+
+  &__identity {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  &__logo {
+    width: 126px;
+    height: auto;
+    aspect-ratio: 126 / 57.164;
+  }
+
+  &__about {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-style: italic;
+    line-height: 28px;
+    color: var(--text-primary);
+  }
+
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-6) var(--space-8);
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  &__link {
+    @include t-ui;
+    color: var(--text-primary);
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__legal {
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--text-secondary);
+    @include t-caption;
+    color: var(--text-secondary);
+  }
+}

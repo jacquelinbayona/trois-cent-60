@@ -1,0 +1,24 @@
+@use "../abstracts" as *;
+
+// Bouton secondaire (« 360 / Button » · Secondary) : fond papier, contour bleu nuit
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px var(--space-8);
+  border: 1px solid var(--brand-navy);
+  border-radius: var(--radius-control);
+  background: var(--surface-paper);
+  color: var(--brand-navy);
+  text-align: center;
+  @include t-ui;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+
+  &:hover {
+    background: var(--brand-navy);
+    color: var(--surface-paper);
+  }
+}

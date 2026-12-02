@@ -1,0 +1,43 @@
+@use "../abstracts" as *;
+
+// Pastille de catégorie (« 360 / Category »)
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  @include t-ui;
+
+  &--interieur {
+    background: var(--surface-paper);
+    border-color: var(--brand-navy);
+    color: var(--brand-navy);
+  }
+
+  &--photo {
+    background: var(--brand-navy);
+    border-color: var(--brand-navy);
+    color: var(--surface-paper);
+  }
+
+  &--art {
+    background: var(--brand-red);
+    border-color: var(--brand-red);
+    color: var(--surface-card);
+  }
+
+  &--musique {
+    background: var(--surface-rose);
+    border-color: var(--surface-rose);
+    color: var(--brand-navy);
+  }
+
+  &--culture {
+    background: var(--brand-forest);
+    border-color: var(--brand-forest);
+    color: var(--surface-paper);
+  }
+}

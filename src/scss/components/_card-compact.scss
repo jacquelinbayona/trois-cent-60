@@ -1,0 +1,47 @@
+@use "../abstracts" as *;
+
+// Carte réduite (« Carte / Article réduit ») : vignette + catégorie, titre, date
+.card-compact {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background: var(--surface-card);
+
+  &__thumb {
+    flex: none;
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+  }
+
+  &__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    min-width: 0;
+  }
+
+  &__tag {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__title {
+    @include t-article-title-small;
+    color: var(--text-primary);
+  }
+
+  &__link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  &__meta {
+    @include t-meta;
+  }
+}

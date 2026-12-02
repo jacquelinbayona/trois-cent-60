@@ -1,0 +1,59 @@
+@use "mixins" as *;
+
+// Styles de texte — noms repris des styles Figma « 360 / … » (valeurs mobile)
+@mixin t-ui {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+@mixin t-meta {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 20px;
+  color: var(--text-secondary);
+}
+
+@mixin t-h2 {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+@mixin t-article-title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+@mixin t-article-title-small {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+@mixin t-chapeau {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+@mixin t-body {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+@mixin t-caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+}

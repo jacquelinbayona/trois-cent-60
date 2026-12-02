@@ -1,0 +1,9 @@
+<article class="card">
+  <div class="card__media">
+    <img class="card__image" src="images/articles/{{ image }}-480.webp" srcset="images/articles/{{ image }}-480.webp 480w, images/articles/{{ image }}-960.webp 960w" sizes="(min-width: 1200px) 632px, calc(100vw - 72px)" alt="{{ alt }}" width="318" height="220" loading="lazy" decoding="async" />
+  </div>
+  <span class="tag tag--{{ category }} card__tag">{{ categoryLabel }}</span>
+  <h3 class="card__title"><a class="card__link" href="{{ href }}">{{ title }}</a></h3>
+  <p class="card__text">{{ text }}</p>
+  <p class="card__meta"><time datetime="{{ date }}">{{ dateLabel }}</time> • {{ author }} · Lecture : {{ read }}</p>
+</article>

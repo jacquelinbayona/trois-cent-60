@@ -1,0 +1,82 @@
+@use "../abstracts" as *;
+
+// Menu plein écran : le panneau vert descend du haut (700 ms, ease-in-out)
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 137px var(--space-8) var(--space-8);
+  overflow-y: auto;
+  background: var(--brand-forest);
+  transform: translateY(-100%);
+  visibility: hidden;
+  transition:
+    transform var(--menu-duration) var(--menu-ease),
+    visibility 0s linear var(--menu-duration);
+
+  .header.is-open & {
+    transform: none;
+    visibility: visible;
+    transition-delay: 0s;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  // Rubriques centrées
+  // Chaque rubrique est un « masque » : le mot monte depuis le bas à l'ouverture
+  &__item {
+    display: flex;
+    justify-content: center;
+    padding-block: 4px; // évite de couper l'accent du É
+    overflow: hidden;
+  }
+
+  &__link {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 64px;
+    text-transform: uppercase;
+    color: var(--surface-card);
+    transform: translateY(120%);
+    // Fermeture : les mots repartent vers le bas, l'un après l'autre
+    transition: transform 500ms var(--menu-ease) calc(var(--i) * 60ms);
+
+    // Ouverture : les mots apparaissent après l'arrivée du panneau
+    .header.is-open & {
+      transform: none;
+      transition-delay: calc(350ms + var(--i) * 90ms);
+    }
+
+    &:focus-visible {
+      outline-color: var(--surface-card);
+    }
+
+    &[aria-current="page"],
+    &:hover {
+      text-decoration: underline;
+      text-decoration-thickness: 4px;
+      text-underline-offset: 6px;
+    }
+  }
+}
+
+// Position de chaque rubrique dans l'animation en cascade
+@for $i from 1 through 8 {
+  .menu__item:nth-child(#{$i}) .menu__link {
+    --i: #{$i - 1};
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu__link {
+    transition-delay: 0s !important;
+  }
+}

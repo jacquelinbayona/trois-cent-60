@@ -1,0 +1,58 @@
+// Polices : Test Die Grotesk C (sans) et Kalice Trial (serif) — fichiers dans src/fonts/
+// Pour ajouter un graisse : copie un bloc et change le fichier + font-weight.
+
+@font-face {
+  font-family: "Test Die Grotesk C";
+  src: url("../fonts/test-die-grotesk-c-light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Die Grotesk C";
+  src: url("../fonts/test-die-grotesk-c-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Die Grotesk C";
+  src: url("../fonts/test-die-grotesk-c-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Die Grotesk C";
+  src: url("../fonts/test-die-grotesk-c-black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kalice Trial";
+  src: url("../fonts/KaliceTrial-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kalice Trial";
+  src: url("../fonts/KaliceTrial-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kalice Trial";
+  src: url("../fonts/KaliceTrial-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

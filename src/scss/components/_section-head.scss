@@ -1,0 +1,25 @@
+@use "../abstracts" as *;
+
+// En-tête thématique : nom de la rubrique + lien « Voir tout »
+.section-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 60px;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-subtle);
+
+  &__title {
+    @include t-h2;
+    color: var(--text-primary);
+  }
+
+  &__link {
+    @include t-ui;
+    color: var(--text-secondary);
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

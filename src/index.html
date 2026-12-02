@@ -1,13 +1,53 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
   <head>
-    <meta charset="utf-8" />
-    <title>eikon parcel starter</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="scss/main.scss" />
+    <include src="components/head.html" locals='{"title":"trois cent 60 — Culture, intérieurs et image","description":"trois cent 60 est un média indépendant qui fait le tour de la culture, des intérieurs et de l’image, avec un regard tourné vers celles et ceux qui créent aujourd’hui.","ogType":"website","imageAlt":"Intérieur d’un chalet en bois sombre baigné de lumière dorée"}'></include>
   </head>
   <body>
-    <h1>Hello world</h1>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <include src="components/header.html"></include>
+
+    <main class="page" id="contenu">
+      <h1 class="visually-hidden">trois cent 60, média indépendant : culture, intérieurs et image</h1>
+
+      <div class="page__stream">
+        <h2 class="visually-hidden">À la une</h2>
+        <include src="components/hero-article.html" locals='{"href":"article.html","category":"interieur","categoryLabel":"Intérieur","image":"chalet","alt":"Intérieur d’un chalet en bois sombre baigné de lumière dorée","title":"Le chalet qui éteint la lumière","text":"En Valais, un mayen de 1890 a été réaménagé tout en bois sombre, entre tradition alpine et calme japonais.","date":"2026-11-24","dateLabel":"24 novembre 2026","author":"Hugo Vuilleumier","read":"5 min"}'></include>
+        <include src="components/hero-article.html" locals='{"href":"#","category":"photo","categoryLabel":"Photo","image":"piscines","alt":"Piscine en plein air vidée, en hiver","title":"Le silence des piscines vides","text":"Pendant trois hivers, Elio Marchand a photographié les piscines en plein air de Suisse romande, fermées et vidées...","date":"2026-11-24","dateLabel":"24 novembre 2026","author":"Hugo Vuilleumier","read":"5 min"}'></include>
+        <include src="components/hero-article.html" locals='{"href":"#","category":"art","categoryLabel":"Art","image":"peindre","alt":"Atelier de peinture avec chutes de toile, fonds de pots et pinceaux usés","title":"Peindre avec ce qui reste","text":"Chutes de toile, fonds de pots, pinceaux usés : la peintre genevoise Sacha Morand ne travaille qu’avec...","date":"2026-11-24","dateLabel":"24 novembre 2026","author":"Hugo Vuilleumier","read":"5 min"}'></include>
+
+        <section class="section" id="interieur" aria-labelledby="interieur-titre">
+          <include src="components/section-head.html" locals='{"id":"interieur-titre","title":"Intérieur","href":"#"}'></include>
+          <div class="section__body">
+            <include src="components/card-article.html" locals='{"href":"#","category":"interieur","categoryLabel":"Intérieur","image":"fromagerie","alt":"Intérieur ouvert d’une ancienne fromagerie de village","title":"Vivre dans une ancienne fromagerie","text":"En Gruyère, un couple d’architectes a transformé une fromagerie de village en maison ouverte, sans effacer son passé.","date":"2026-11-22","dateLabel":"22 novembre 2026","author":"Hugo Vuilleumier","read":"4 min"}'></include>
+            <include src="components/card-compact.html" locals='{"href":"#","category":"interieur","categoryLabel":"Intérieur","image":"cuisine","alt":"Grande table de cuisine en bois","title":"La cuisine est devenue la pièce principale","date":"2026-11-21","dateLabel":"21 novembre 2026","read":"5 min"}'></include>
+            <include src="components/card-compact.html" locals='{"href":"#","category":"interieur","categoryLabel":"Intérieur","image":"bibliotheque","alt":"Chambre dans une ancienne salle de lecture","title":"Dormir dans une ancienne bibliothèque","date":"2026-11-21","dateLabel":"21 novembre 2026","read":"5 min"}'></include>
+          </div>
+        </section>
+
+        <section class="section" id="photo" aria-labelledby="photo-titre">
+          <include src="components/section-head.html" locals='{"id":"photo-titre","title":"Photo","href":"#"}'></include>
+          <div class="section__body">
+            <include src="components/card-article.html" locals='{"href":"#","category":"photo","categoryLabel":"Photo","image":"horlogers","alt":"Gros plan macro sur les mains d’un horloger assemblant une montre","title":"Les mains des derniers horlogers","text":"Dans la vallée de Joux, quelques artisan·es assemblent encore des montres entièrement à la main. Pendant un an, Nora Golay a photographié leurs gestes de très près, au macro, sans jamais montrer un visage.","date":"2026-11-21","dateLabel":"21 novembre 2026","author":"Hugo Vuilleumier","read":"5 min"}'></include>
+            <include src="components/card-article.html" locals='{"href":"#","category":"photo","categoryLabel":"Photo","image":"leman","alt":"Le lac Léman vu depuis la rive de Vevey","title":"Le Léman, une image par jour","text":"Depuis le 1er janvier, le photographe Arno Berthoud plante sa chambre grand format au même endroit, sur la rive de Vevey, et prend une seule photo par jour...","date":"2026-11-21","dateLabel":"21 novembre 2026","author":"Hugo Vuilleumier","read":"5 min"}'></include>
+          </div>
+        </section>
+
+        <section class="section" id="musique" aria-labelledby="musique-titre">
+          <include src="components/section-head.html" locals='{"id":"musique-titre","title":"Musique","href":"#"}'></include>
+          <div class="section__body">
+            <include src="components/card-media.html" locals='{"href":"#","category":"art","categoryLabel":"Art","image":"ceramiste-serie","alt":"Mains d’une céramiste façonnant une pièce dans son atelier","badge":"SÉRIE · 8 photos","title":"L’atelier d’une céramiste, en huit images","date":"2026-11-21","dateLabel":"21 novembre 2026","format":"Série · 8 photos"}'></include>
+            <include src="components/card-compact.html" locals='{"href":"#","category":"musique","categoryLabel":"Musique","image":"eglises-vignette","alt":"Violoncelle posé dans une église vide","title":"Elle enregistre ses albums dans des églises vides","date":"2026-11-21","dateLabel":"21 novembre 2026","read":"5 min"}'></include>
+            <include src="components/card-compact.html" locals='{"href":"#","category":"photo","categoryLabel":"Photo","image":"bus-vignette","alt":"Passagers dans le dernier bus de la nuit à Fribourg","title":"Les visages de la dernière ligne de bus","date":"2026-11-21","dateLabel":"21 novembre 2026","read":"5 min"}'></include>
+          </div>
+        </section>
+      </div>
+
+      <include src="components/explore.html"></include>
+    </main>
+
+    <include src="components/footer.html"></include>
 
     <script src="js/main.js" type="module"></script>
   </body>

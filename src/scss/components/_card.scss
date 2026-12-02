@@ -1,0 +1,73 @@
+@use "../abstracts" as *;
+
+// Carte article (« Carte / Article ») + variante média (« Carte / Article média »)
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  background: var(--surface-card);
+
+  &__media {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__tag {
+    position: relative;
+    z-index: 1;
+    padding: var(--space-2) var(--space-4);
+  }
+
+  &__title {
+    @include t-article-title;
+    color: var(--text-primary);
+  }
+
+  // Lien étiré : toute la carte est cliquable
+  &__link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  &__text {
+    @include t-chapeau;
+    line-height: 32px;
+    color: var(--text-primary);
+  }
+
+  &__meta {
+    @include t-meta;
+  }
+
+  // Badge « SÉRIE · 8 photos » posé sur l'image
+  &__badge {
+    position: absolute;
+    left: var(--space-4);
+    bottom: var(--space-4);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: var(--space-2) 10px;
+    border-radius: var(--radius-pill);
+    background: var(--brand-navy);
+    color: var(--surface-card);
+    @include t-caption;
+  }
+
+  &__badge-icon {
+    width: 12px;
+    height: 12px;
+  }
+}

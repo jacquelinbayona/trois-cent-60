@@ -1,0 +1,9 @@
+{
+  "name": "tc60-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Dépendances des scripts d'images, séparées du projet pour ne pas toucher au package-lock.json principal",
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}

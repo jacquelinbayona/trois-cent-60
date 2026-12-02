@@ -1,0 +1,92 @@
+@use "../abstracts" as *;
+
+// Fin d'article : « Explore [Intérieur] » + carrousel de 3 recommandations
+.explore {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-6);
+  background: var(--surface-card);
+  border-top: 2px solid var(--brand-navy);
+
+  &__head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  &__heading {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  &__title {
+    @include t-h2;
+    color: var(--text-primary);
+  }
+
+  &__switch {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  &__category {
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--brand-navy);
+    border-radius: var(--radius-control);
+    background: var(--surface-card);
+    color: var(--brand-navy);
+    @include t-article-title;
+  }
+
+  // Zone tactile 44 × 44 autour de l'icône 24 × 24
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+  }
+
+  &__invite,
+  &__help {
+    @include t-ui;
+    color: var(--text-secondary);
+  }
+
+  // Défilement horizontal sur mobile
+  &__track {
+    display: flex;
+    gap: var(--space-6);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: var(--space-3);
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  &__item {
+    flex: none;
+    width: 312px;
+    scroll-snap-align: start;
+
+    .card {
+      height: 100%;
+      padding: var(--space-3);
+    }
+  }
+
+  &__foot {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    color: var(--text-secondary);
+  }
+
+  &__count {
+    @include t-caption;
+  }
+}

@@ -1,0 +1,19 @@
+@use "../abstracts" as *;
+
+// Partage de l'article (« Article / Partage »)
+.share {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+
+  &__title {
+    @include t-ui;
+    color: var(--text-primary);
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+}
