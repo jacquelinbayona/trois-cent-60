@@ -37,16 +37,58 @@
   padding-inline: var(--page-gutter);
 }
 
-// Section thématique (Intérieur, Photo, Musique…)
+// Section thématique (Intérieur, Photo, Art…)
 .section {
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
   margin-top: var(--space-12); // rupture plus nette entre deux rubriques
+
+  @include up("xl") {
+    gap: var(--space-8);
+    // 128 px entre deux rubriques, gap du flux compris
+    margin-top: calc(var(--space-16) * 2 - var(--space-8));
+  }
 }
 
 .section__body {
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
+
+  // Desktop : grille de 8 colonnes (1312 px, gouttière 48 px).
+  // Grande carte = 4 colonnes (632 px), petite carte = 2 colonnes (292 px)
+  @include up("xl") {
+    &--grid {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      column-gap: var(--space-12);
+      row-gap: var(--space-6);
+      align-items: start;
+    }
+  }
+}
+
+.section__item {
+  min-width: 0;
+
+  @include up("xl") {
+    grid-column: span 2;
+
+    &--wide {
+      grid-column: span 4;
+    }
+  }
+}
+
+// Liste de cartes réduites : empilées, sur 4 colonnes en desktop
+.section__list {
+  display: contents;
+
+  @include up("xl") {
+    grid-column: span 4;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
 }

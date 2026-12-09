@@ -21,3 +21,7 @@
 @use "components/menu";
 @use "components/explore";
 @use "components/footer";
+@use "components/gallery";
+
+// Toujours en dernier
+@use "layout/utilities";

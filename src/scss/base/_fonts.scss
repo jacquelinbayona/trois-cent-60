@@ -26,6 +26,22 @@
 }
 
 @font-face {
+  font-family: "Test Die Grotesk C";
+  src: url("../fonts/TestDieGrotesk-C-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Die Grotesk C";
+  src: url("../fonts/TestDieGrotesk-C-Black.woff") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Kalice Trial";
   src: url("../fonts/KaliceTrial-Regular.woff2") format("woff2");
   font-weight: 400;

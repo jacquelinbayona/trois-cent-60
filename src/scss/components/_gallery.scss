@@ -1,0 +1,173 @@
+@use "../abstracts" as *;
+
+// « Découvrir » (desktop) : galerie accordéon de 5 bandes.
+// Bande ouverte = 6 parts, bande fermée = 1 part (768 px / 128 px dans une grille de 1312 px)
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+
+  @include up("xl") {
+    margin-top: calc(var(--space-16) * 2 - var(--space-8));
+  }
+
+  &__bands {
+    display: flex;
+    gap: var(--space-2);
+    height: 560px;
+  }
+
+  &__band {
+    position: relative;
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: var(--radius-control);
+    transition: flex-grow var(--menu-duration) var(--menu-ease);
+
+    &.is-active {
+      flex-grow: 6;
+    }
+  }
+
+  &__link {
+    position: absolute;
+    inset: 0;
+    display: block;
+    color: var(--surface-paper);
+  }
+
+  // L'image garde sa largeur d'origine, centrée : la bande fermée en montre le milieu
+  &__image {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 768px;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+    transform: translateX(-50%);
+  }
+
+  // Voile sombre : fermée = voile léger partout, ouverte = voile renforcé en bas
+  // pour que le texte reste lisible sur la photo
+  &__veil {
+    position: absolute;
+    inset: 0;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transition: opacity var(--menu-duration) var(--menu-ease);
+    }
+
+    &::before {
+      background: linear-gradient(to top, rgba(0, 35, 68, 0.72) 0%, rgba(0, 35, 68, 0.03) 60%, rgba(0, 35, 68, 0.32) 100%);
+    }
+
+    &::after {
+      background: linear-gradient(to top, rgba(0, 35, 68, 0.82) 0%, rgba(0, 35, 68, 0.5) 35%, rgba(0, 35, 68, 0.05) 100%);
+      opacity: 0;
+    }
+  }
+
+  &__band.is-active &__veil::before {
+    opacity: 0;
+  }
+
+  &__band.is-active &__veil::after {
+    opacity: 1;
+  }
+
+  // Numéro : centré dans la bande fermée, à gauche dans la bande ouverte
+  &__number {
+    @include t-ui;
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  &__band.is-active &__number {
+    top: 24px;
+    left: var(--space-6);
+    width: auto;
+  }
+
+  // Titre vertical (bande fermée) : même famille de police que les titres d'articles
+  &__label {
+    @include t-article-title-small;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    font-size: 16px;
+    line-height: 20px;
+    white-space: nowrap;
+    writing-mode: vertical-rl;
+    transform: translateX(-50%) rotate(180deg);
+    opacity: 1;
+    transition: opacity 200ms ease 300ms;
+  }
+
+  &__band.is-active &__label {
+    opacity: 0;
+    transition-delay: 0s;
+  }
+
+  // Texte (bande ouverte)
+  &__text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    width: 768px;
+    padding: 0 var(--space-6) var(--space-6);
+    visibility: hidden;
+    opacity: 0;
+    transition:
+      opacity 300ms ease,
+      visibility 0s linear 300ms;
+  }
+
+  &__band.is-active &__text {
+    visibility: visible;
+    opacity: 1;
+    transition:
+      opacity 400ms ease calc(var(--menu-duration) * 0.4),
+      visibility 0s;
+  }
+
+  &__tag {
+    font-size: 14px;
+    line-height: 18px;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    @include t-article-title;
+    max-width: 560px;
+  }
+
+  &__chapeau {
+    @include t-body;
+    max-width: 480px;
+  }
+
+  &__meta {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 20px;
+  }
+
+  &__link:focus-visible {
+    outline-color: var(--surface-paper);
+    outline-offset: -4px;
+  }
+}

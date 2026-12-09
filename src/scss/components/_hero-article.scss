@@ -33,6 +33,12 @@
     inset: 0;
   }
 
+  &__aside {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
   &__text {
     @include t-body;
     color: var(--text-primary);
@@ -53,5 +59,29 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+  }
+
+  // Desktop : titre à gauche, accroche à droite, photo large dessous
+  @include up("xl") {
+    &__content {
+      flex-direction: row;
+      align-items: baseline; // titre et accroche posés sur la même ligne de base
+      gap: var(--space-12);
+    }
+
+    &__title {
+      flex: 1 1 0;
+      font-size: 64px;
+      line-height: 64px;
+    }
+
+    &__aside {
+      flex: 1 1 0;
+    }
+
+    &__media {
+      margin-top: var(--space-12); // plus d'air entre le titre et la photo
+      height: 500px;
+    }
   }
 }

@@ -1,0 +1,14 @@
+@use "../abstracts" as *;
+
+// Contenu propre à un format : à charger EN DERNIER pour l'emporter sur display: flex / grid des composants
+.only-mobile {
+  @include up("xl") {
+    display: none;
+  }
+}
+
+.only-desktop {
+  @include below("xl") {
+    display: none;
+  }
+}

@@ -11,6 +11,13 @@ $breakpoints: (
   }
 }
 
+// Pour masquer un élément en dessous d'un breakpoint (sert aux utilitaires only-desktop)
+@mixin below($key) {
+  @media (max-width: #{map-get($breakpoints, $key) - 0.02px}) {
+    @content;
+  }
+}
+
 @mixin visually-hidden {
   position: absolute;
   width: 1px;

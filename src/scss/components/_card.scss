@@ -76,4 +76,12 @@
     width: 12px;
     height: 12px;
   }
+
+  @include up("xl") {
+    padding: var(--space-2);
+
+    &__media {
+      height: 214px;
+    }
+  }
 }

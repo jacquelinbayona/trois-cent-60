@@ -101,4 +101,41 @@
     font-weight: 700;
     color: var(--text-primary);
   }
+
+  // Desktop : 3 recommandations côte à côte, dans la grille de 1312 px
+  @include up("xl") {
+    margin-inline: var(--page-gutter);
+
+    &__head {
+      flex-direction: row;
+      align-items: center;
+      gap: var(--space-8); // l'invitation reste liée au titre, pas isolée à droite
+    }
+
+    &__track {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-8);
+      overflow: visible;
+      padding-bottom: 0;
+
+      &[hidden] {
+        display: none;
+      }
+    }
+
+    &__item {
+      width: auto;
+
+      .card {
+        padding: var(--space-2);
+      }
+    }
+
+    &__foot {
+      flex-direction: row;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+  }
 }

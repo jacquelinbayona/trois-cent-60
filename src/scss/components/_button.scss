@@ -28,5 +28,10 @@
     width: auto;
     min-height: 44px; // zone tactile
     padding: 10px var(--space-4);
+
+    @include up("xl") {
+      flex: 0 0 auto;
+      padding-inline: var(--space-8);
+    }
   }
 }
