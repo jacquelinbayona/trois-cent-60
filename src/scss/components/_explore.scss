@@ -42,11 +42,20 @@
   }
 
   // Zone tactile 44 × 44 autour de l'icône 24 × 24
+  // L'icône est un vrai bouton : contour + fond
   &__icon {
     display: grid;
     place-items: center;
     width: 44px;
     height: 44px;
+    border: 1px solid var(--brand-navy);
+    border-radius: var(--radius-pill);
+    background: var(--surface-paper);
+    transition: background-color 200ms ease;
+  }
+
+  &__switch:hover &__icon {
+    background: var(--surface-rose);
   }
 
   &__invite,
@@ -86,7 +95,10 @@
     color: var(--text-secondary);
   }
 
+  // Indication de pagination : lisible (16 px, texte principal)
   &__count {
-    @include t-caption;
+    @include t-ui;
+    font-weight: 700;
+    color: var(--text-primary);
   }
 }

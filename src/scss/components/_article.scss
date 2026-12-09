@@ -44,7 +44,7 @@
     color: var(--text-primary);
 
     p {
-      @include t-chapeau;
+      @include t-body;
     }
 
     h2 {
@@ -52,10 +52,9 @@
     }
   }
 
-  // Introduction (sans serif, plus petite)
+  // Chapô : introduction de l'article, plus grande que le corps de texte
   &__lead {
-    @include t-ui;
-    font-family: var(--font-sans);
+    @include t-chapeau;
   }
 
   // Derniers paragraphes (18 / 27)

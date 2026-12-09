@@ -6,12 +6,13 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-6);
+  gap: var(--space-3); // tag, titre, texte et date forment un seul groupe
   padding: var(--space-6);
   background: var(--surface-card);
 
   &__media {
     position: relative;
+    margin-bottom: var(--space-3); // image ↔ groupe de texte : 16 px
     width: 100%;
     height: 220px;
     overflow: hidden;
@@ -42,9 +43,14 @@
   }
 
   &__text {
-    @include t-chapeau;
-    line-height: 32px;
+    @include t-body;
     color: var(--text-primary);
+    // Limite les variations de hauteur entre les cartes
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    overflow: hidden;
   }
 
   &__meta {

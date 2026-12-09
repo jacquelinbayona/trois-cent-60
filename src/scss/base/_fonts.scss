@@ -3,7 +3,7 @@
 
 @font-face {
   font-family: "Test Die Grotesk C";
-  src: url("../fonts/test-die-grotesk-c-light.woff2") format("woff2");
+  src: url("../fonts/TestDieGrotesk-C-Light.woff") format("woff");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: "Test Die Grotesk C";
-  src: url("../fonts/test-die-grotesk-c-regular.woff2") format("woff2");
+  src: url("../fonts/TestDieGrotesk-C-Regular.woff") format("woff");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -19,16 +19,8 @@
 
 @font-face {
   font-family: "Test Die Grotesk C";
-  src: url("../fonts/test-die-grotesk-c-bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Test Die Grotesk C";
-  src: url("../fonts/test-die-grotesk-c-black.woff2") format("woff2");
-  font-weight: 900;
+  src: url("../fonts/TestDieGrotesk-C-Medium.woff") format("woff");
+  font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
@@ -46,6 +38,14 @@
   src: url("../fonts/KaliceTrial-Italic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kalice Trial";
+  src: url("../fonts/KaliceTrial-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
   font-display: swap;
 }
 

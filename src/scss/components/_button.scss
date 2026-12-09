@@ -21,4 +21,12 @@
     background: var(--brand-navy);
     color: var(--surface-paper);
   }
+
+  // Version compacte (actions facultatives, ex. partage) : largeur au contenu
+  &--compact {
+    flex: 1 1 auto;
+    width: auto;
+    min-height: 44px; // zone tactile
+    padding: 10px var(--space-4);
+  }
 }

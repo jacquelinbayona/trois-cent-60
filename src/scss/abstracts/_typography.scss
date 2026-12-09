@@ -37,11 +37,12 @@
   line-height: 24px;
 }
 
+// Chapô : introduction d'article, valorisée (corps plus grand, graisse Medium)
 @mixin t-chapeau {
   font-family: var(--font-serif);
-  font-size: 20px;
-  font-weight: 400;
-  line-height: 24px;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 32px;
 }
 
 @mixin t-body {

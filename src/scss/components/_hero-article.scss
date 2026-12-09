@@ -6,7 +6,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-6);
+  gap: var(--space-3); // le tag reste proche de son titre (proximité)
   background: var(--surface-card);
 
   &__tag {
@@ -18,7 +18,7 @@
   &__content {
     display: flex;
     flex-direction: column;
-    gap: var(--space-6);
+    gap: var(--space-3);
     width: 100%;
   }
 
@@ -34,7 +34,7 @@
   }
 
   &__text {
-    @include t-chapeau;
+    @include t-body;
     color: var(--text-primary);
   }
 
@@ -43,6 +43,7 @@
   }
 
   &__media {
+    margin-top: var(--space-6); // plus d'espace entre le texte et la photo
     width: 100%;
     height: 260px;
     overflow: hidden;
