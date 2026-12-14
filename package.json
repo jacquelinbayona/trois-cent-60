@@ -6,9 +6,8 @@
     "clean:output": "rimraf dist",
     "clean:cache": "rimraf .parcel-cache",
     "dev": "npm run clean:cache && parcel 'src/*.html'",
-    "build": "npm run clean:output && parcel build 'src/*.html' --public-url '.' --no-cache",
-    "images": "npm --prefix scripts install --no-audit --no-fund && node scripts/optimize-images.mjs",
-    "images:download": "bash scripts/download-figma-assets.sh"
+    "build": "npm run clean:output && parcel build 'src/*.html' --public-url '.' --no-cache && node scripts/share-urls.mjs",
+    "images": "npm --prefix scripts install --no-audit --no-fund && node scripts/optimize-images.mjs"
   },
   "repository": {
     "type": "git",

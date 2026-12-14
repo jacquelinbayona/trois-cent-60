@@ -14,16 +14,16 @@
   }
 
   &__logo {
-    width: 126px;
+    width: 7.875rem;
     height: auto;
     aspect-ratio: 126 / 57.164;
   }
 
   &__about {
     font-family: var(--font-serif);
-    font-size: 20px;
+    font-size: 1.25rem;
     font-style: italic;
-    line-height: 28px;
+    line-height: 1.75rem;
     color: var(--text-primary);
   }
 
@@ -57,7 +57,7 @@
 
   @include up("xl") {
     display: grid;
-    grid-template-columns: 462px 1fr;
+    grid-template-columns: 28.875rem 1fr;
     column-gap: var(--space-16);
     row-gap: var(--space-8);
     align-items: start;

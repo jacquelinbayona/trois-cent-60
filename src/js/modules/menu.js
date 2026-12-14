@@ -20,6 +20,9 @@ export function initMenu() {
     toggle.setAttribute("aria-expanded", String(open));
     toggle.textContent = open ? "Close" : "Menu";
     menu.inert = !open;
+    document.querySelectorAll("main, .footer, .skip-link").forEach((el) => {
+      el.inert = open;
+    });
   };
 
   toggle.addEventListener("click", () => {

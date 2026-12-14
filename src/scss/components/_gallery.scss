@@ -14,7 +14,7 @@
   &__bands {
     display: flex;
     gap: var(--space-2);
-    height: 560px;
+    height: 35rem;
   }
 
   &__band {
@@ -42,7 +42,7 @@
     position: absolute;
     top: 0;
     left: 50%;
-    width: 768px;
+    width: 48rem;
     max-width: none;
     height: 100%;
     object-fit: cover;
@@ -85,14 +85,14 @@
   &__number {
     @include t-ui;
     position: absolute;
-    top: 20px;
+    top: 1.25rem;
     left: 0;
     width: 100%;
     text-align: center;
   }
 
   &__band.is-active &__number {
-    top: 24px;
+    top: 1.5rem;
     left: var(--space-6);
     width: auto;
   }
@@ -101,10 +101,10 @@
   &__label {
     @include t-article-title-small;
     position: absolute;
-    bottom: 20px;
+    bottom: 1.25rem;
     left: 50%;
-    font-size: 16px;
-    line-height: 20px;
+    font-size: 1rem;
+    line-height: 1.25rem;
     white-space: nowrap;
     writing-mode: vertical-rl;
     transform: translateX(-50%) rotate(180deg);
@@ -126,7 +126,7 @@
     flex-direction: column;
     align-items: flex-start;
     gap: var(--space-3);
-    width: 768px;
+    width: 48rem;
     padding: 0 var(--space-6) var(--space-6);
     visibility: hidden;
     opacity: 0;
@@ -144,30 +144,28 @@
   }
 
   &__tag {
-    font-size: 14px;
-    line-height: 18px;
+    font-size: 0.875rem;
+    line-height: 1.125rem;
     text-transform: uppercase;
   }
 
   &__title {
     @include t-article-title;
-    max-width: 560px;
+    max-width: 35rem;
   }
 
   &__chapeau {
     @include t-body;
-    max-width: 480px;
+    max-width: 30rem;
   }
 
   &__meta {
-    font-family: var(--font-sans);
-    font-size: 15px;
-    font-weight: 300;
-    line-height: 20px;
+    @include t-meta;
+    color: inherit;
   }
 
   &__link:focus-visible {
     outline-color: var(--surface-paper);
-    outline-offset: -4px;
+    outline-offset: -0.25rem;
   }
 }

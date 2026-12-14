@@ -46,8 +46,8 @@
   &__icon {
     display: grid;
     place-items: center;
-    width: 44px;
-    height: 44px;
+    width: 2.75rem;
+    height: 2.75rem;
     border: 1px solid var(--brand-navy);
     border-radius: var(--radius-pill);
     background: var(--surface-paper);
@@ -79,7 +79,7 @@
 
   &__item {
     flex: none;
-    width: 312px;
+    width: 19.5rem;
     scroll-snap-align: start;
 
     .card {

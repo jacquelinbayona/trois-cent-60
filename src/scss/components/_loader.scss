@@ -33,13 +33,13 @@
     display: flex;
     align-items: baseline;
     font-family: var(--font-serif);
-    font-size: clamp(96px, 28vw, 120px);
+    font-size: clamp(6rem, 28vw, 7.5rem);
     font-weight: 500;
     line-height: 1;
     font-variant-numeric: tabular-nums;
 
     @include up("xl") {
-      font-size: 200px;
+      font-size: 12.5rem;
     }
   }
 

@@ -22,18 +22,18 @@
   --border-subtle: #d8d4cb;
 
   // space — mode Mobile
-  --space-1: 2px;
-  --space-2: 4px;
-  --space-3: 8px;
-  --space-4: 12px;
-  --space-6: 16px;
-  --space-8: 24px;
-  --space-12: 32px; // pas utilisé sur les écrans mobile : valeur estimée
-  --space-16: 48px; // pas utilisé sur les écrans mobile : valeur estimée
+  --space-1: 0.125rem;
+  --space-2: 0.25rem;
+  --space-3: 0.5rem;
+  --space-4: 0.75rem;
+  --space-6: 1rem;
+  --space-8: 1.5rem;
+  --space-12: 2rem; // pas utilisé sur les écrans mobile : valeur estimée
+  --space-16: 3rem; // pas utilisé sur les écrans mobile : valeur estimée
 
   // radius
   --radius-none: 0;
-  --radius-control: 4px;
+  --radius-control: 0.25rem;
   --radius-pill: 999px;
 
   // Polices (styles de texte « 360 / … » : voir abstracts/_typography.scss)
@@ -41,8 +41,8 @@
   --font-serif: "Kalice Trial", Georgia, "Times New Roman", serif;
 
   // Mise en page (hors Figma)
-  --page-gutter: 20px;
-  --header-gutter: 24px;
+  --page-gutter: 1.25rem;
+  --header-gutter: 1.5rem;
 
   // Animation du menu (cf. description Figma « Navigation »)
   --menu-duration: 700ms;
@@ -52,15 +52,15 @@
 // space — mode Desktop
 @include up("xl") {
   :root {
-    --space-1: 4px;
-    --space-2: 8px;
-    --space-3: 12px;
-    --space-4: 16px;
-    --space-6: 24px;
-    --space-8: 32px;
-    --space-12: 48px;
-    --space-16: 64px;
-    --page-gutter: 64px;
-    --header-gutter: 64px;
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --page-gutter: 4rem;
+    --header-gutter: 4rem;
   }
 }

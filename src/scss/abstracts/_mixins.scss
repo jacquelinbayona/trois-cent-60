@@ -1,8 +1,8 @@
 // Breakpoints — mobile first (base = 360–578px, desktop = 1200px+)
 $breakpoints: (
-  "sm": 579px,
-  "md": 768px,
-  "xl": 1200px,
+  "sm": 36.1875em,
+  "md": 48em,
+  "xl": 75em,
 );
 
 @mixin up($key) {
@@ -13,7 +13,7 @@ $breakpoints: (
 
 // Pour masquer un élément en dessous d'un breakpoint (sert aux utilitaires only-desktop)
 @mixin below($key) {
-  @media (max-width: #{map-get($breakpoints, $key) - 0.02px}) {
+  @media (max-width: #{map-get($breakpoints, $key) - 0.01em}) {
     @content;
   }
 }

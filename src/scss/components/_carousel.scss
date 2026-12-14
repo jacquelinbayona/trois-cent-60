@@ -6,7 +6,7 @@
   overflow: clip;
   height: 75vh;
   height: 75svh;
-  min-height: 420px;
+  min-height: 26.25rem;
 
   &__track {
     display: flex;
@@ -33,7 +33,7 @@
 
     &:focus-visible {
       outline-color: var(--surface-card);
-      outline-offset: -8px;
+      outline-offset: -0.5rem;
     }
   }
 
@@ -70,8 +70,7 @@
 
     &__title {
       max-width: 18ch;
-      font-size: 64px;
-      line-height: 64px;
+      @include t-display;
     }
   }
 }

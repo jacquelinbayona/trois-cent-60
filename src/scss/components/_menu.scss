@@ -7,7 +7,7 @@
   z-index: 1;
   display: flex;
   flex-direction: column;
-  padding: 153px var(--space-8) var(--space-8);
+  padding: 9.5625rem var(--space-8) var(--space-8);
   overflow-y: auto;
   background: var(--brand-forest);
   transform: translateY(-100%);
@@ -33,16 +33,16 @@
   &__item {
     display: flex;
     justify-content: center;
-    padding-block: 4px; // évite de couper l'accent du É
+    padding-block: 0.25rem; // évite de couper l'accent du É
     overflow: hidden;
   }
 
   &__link {
     display: block;
     font-family: var(--font-sans);
-    font-size: 52px;
+    font-size: 3.25rem;
     font-weight: 900;
-    line-height: 64px;
+    line-height: 4rem;
     text-transform: uppercase;
     color: var(--surface-card);
     transform: translateY(120%);
@@ -62,8 +62,8 @@
     &[aria-current="page"],
     &:hover {
       text-decoration: underline;
-      text-decoration-thickness: 4px;
-      text-underline-offset: 6px;
+      text-decoration-thickness: 0.25rem;
+      text-underline-offset: 0.375rem;
     }
   }
 }
@@ -78,19 +78,19 @@
 // Desktop : même panneau plein écran, rubriques en escalier sur une grille de 6 colonnes
 @include up("xl") {
   .menu {
-    padding: 168px var(--header-gutter) var(--space-8);
+    padding: 10.5rem var(--header-gutter) var(--space-8);
 
     &__list {
       display: grid;
       grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 30px 10px;
+      gap: 1.875rem 0.625rem;
       width: min(100%, 1312px);
       margin-inline: auto;
     }
 
     &__item {
       justify-content: flex-start;
-      padding-block: 20px; // laisse la place aux accents (le mot dépasse sa ligne de 64 px)
+      padding-block: 1.25rem; // laisse la place aux accents (le mot dépasse sa ligne de 64 px)
     }
 
     // Home en colonne 1, Culture en 2, Photo en 3, etc.
@@ -102,14 +102,14 @@
     }
 
     &__link {
-      font-size: 112px;
+      font-size: 7rem;
       white-space: nowrap;
       transform: translateY(170%);
 
       &[aria-current="page"],
       &:hover {
-        text-decoration-thickness: 6px;
-        text-underline-offset: 10px;
+        text-decoration-thickness: 0.375rem;
+        text-underline-offset: 0.625rem;
       }
     }
   }

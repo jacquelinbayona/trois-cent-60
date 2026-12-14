@@ -6,7 +6,7 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  padding: 14px var(--space-8);
+  padding: 0.875rem var(--space-8);
   border: 1px solid var(--brand-navy);
   border-radius: var(--radius-control);
   background: var(--surface-paper);
@@ -26,8 +26,8 @@
   &--compact {
     flex: 1 1 auto;
     width: auto;
-    min-height: 44px; // zone tactile
-    padding: 10px var(--space-4);
+    min-height: 2.75rem; // zone tactile
+    padding: 0.625rem var(--space-4);
 
     @include up("xl") {
       flex: 0 0 auto;

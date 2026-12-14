@@ -18,17 +18,17 @@
   }
 
   &__logo-img {
-    width: 126px;
+    width: 7.875rem;
     height: auto;
     aspect-ratio: 126 / 57.164;
     transition: filter var(--menu-duration) var(--menu-ease);
   }
 
   &__toggle {
-    min-height: 44px;
-    padding: 10px 20px;
+    min-height: 2.75rem;
+    padding: 0.625rem 1.25rem;
     border: 1px solid var(--brand-forest);
-    border-radius: 20px;
+    border-radius: 1.25rem;
     color: var(--brand-forest);
     @include t-ui;
     transition:
