@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <include src="components/head.html" locals='{"title": "Elle brode les rivières — trois cent 60", "description": "Des kilomètres de fil bleu pour quelques kilomètres d’eau. Une brodeuse reconstitue les cours d’eau de sa région, méandre après méandre.", "ogType": "article", "imageAlt": "Broderie représentant une rivière"}'></include>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <include src="components/loader.html"></include>
+
+    <include src="components/header.html"></include>
+
+    <main class="page" id="contenu">
+      <article class="article page__stream">
+        <header class="article__header">
+          <h1 class="article__title">Elle brode les rivières</h1>
+          <div class="article__info">
+            <a class="tag tag--art" href="index.html#art">Art</a>
+            <p class="article__meta"><time datetime="2026-11-21">21 novembre 2026</time> • La rédaction · Lecture : 5 min</p>
+          </div>
+        </header>
+
+        <figure class="article__figure">
+          <img class="article__image" src="images/articles/broderie-480.webp" srcset="images/articles/broderie-480.webp 480w, images/articles/broderie-960.webp 960w" sizes="(min-width: 1200px) 728px, calc(100vw - 40px)" alt="Broderie représentant une rivière" width="350" height="225" decoding="async" />
+        </figure>
+
+        <include src="components/share.html"></include>
+
+        <div class="article__body">
+          <p class="article__lead">Des kilomètres de fil bleu pour quelques kilomètres d’eau. Une brodeuse reconstitue les cours d’eau de sa région, méandre après méandre.</p>
+          <p>Tout part d’une carte. Elle reporte le tracé sur une toile de lin, puis longe la rive à pied avant de choisir ses fils. La couleur vient de ce qu’elle a vu, pas de la légende.</p>
+          <p>Une broderie de la taille d’une nappe lui demande environ trois mois, à raison de deux heures chaque soir.</p>
+
+          <h2>Le point et le courant</h2>
+          <p>Les eaux calmes sont faites de points longs et parallèles. Les remous, de petits nœuds serrés. Là où la rivière a été canalisée, le fil devient droit et régulier, et la différence saute aux yeux.</p>
+
+          <h2>Une mémoire des berges</h2>
+          <p class="article__note">En comparant avec d’anciennes cartes, elle brode parfois en pointillé les bras disparus. Ces traces légères intriguent le public, qui cherche sa maison et découvre qu’elle se trouve dans un ancien lit.</p>
+          <p class="article__note"><strong>Ce qu’on retient :</strong> Palette : bleus, gris-vert, écru · Matières : lin, coton, soie · L’idée à voler : parcourir un lieu avant de le représenter.</p>
+        </div>
+      </article>
+
+      <include src="components/explore.html"></include>
+    </main>
+
+    <include src="components/footer.html"></include>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

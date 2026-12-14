@@ -12,6 +12,7 @@
 @use "components/tag";
 @use "components/section-head";
 @use "components/hero-article";
+@use "components/carousel";
 @use "components/card";
 @use "components/card-compact";
 @use "components/button";
@@ -22,6 +23,7 @@
 @use "components/explore";
 @use "components/footer";
 @use "components/gallery";
+@use "components/loader";
 
 // Toujours en dernier
 @use "layout/utilities";

@@ -6,23 +6,16 @@
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
 
+    <include src="components/loader.html"></include>
+
     <include src="components/header.html"></include>
 
     <main class="page" id="contenu">
       <h1 class="visually-hidden">trois cent 60, média indépendant : culture, intérieurs et image</h1>
 
+      <include src="components/carousel.html"></include>
+
       <div class="page__stream">
-        <h2 class="visually-hidden only-mobile">À la une</h2>
-        <include src="components/hero-article.html" locals='{"href":"article.html","category":"interieur","categoryLabel":"Intérieur","image":"chalet","alt":"Intérieur d’un chalet en bois sombre baigné de lumière dorée","title":"Le chalet qui éteint la lumière","text":"En Valais, un mayen de 1890 a été réaménagé tout en bois sombre, entre tradition alpine et calme japonais.","date":"2026-11-24","dateLabel":"24 novembre 2026","author":"Hugo Vuilleumier","read":"5 min"}'></include>
-
-        <!-- Mobile : deux autres articles à la une, en pleine largeur -->
-        <div class="only-mobile">
-          <include src="components/hero-article.html" locals='{"href":"#","category":"photo","categoryLabel":"Photo","image":"piscines","alt":"Piscine en plein air vidée, en hiver","title":"Le silence des piscines vides","text":"Pendant trois hivers, Elio Marchand a photographié les piscines en plein air de Suisse romande, fermées et vidées...","date":"2026-11-24","dateLabel":"24 novembre 2026","author":"Hugo Vuilleumier","read":"5 min"}'></include>
-        </div>
-        <div class="only-mobile">
-          <include src="components/hero-article.html" locals='{"href":"#","category":"art","categoryLabel":"Art","image":"peindre","alt":"Atelier de peinture avec chutes de toile, fonds de pots et pinceaux usés","title":"Peindre avec ce qui reste","text":"Chutes de toile, fonds de pots, pinceaux usés : la peintre genevoise Sacha Morand ne travaille qu’avec...","date":"2026-11-24","dateLabel":"24 novembre 2026","author":"Hugo Vuilleumier","read":"5 min"}'></include>
-        </div>
-
         <!-- Desktop : grille « À la une » (6 cartes) -->
         <section class="section only-desktop" id="une" aria-labelledby="une-titre">
           <div class="section-head">
@@ -30,22 +23,22 @@
           </div>
           <div class="section__body section__body--grid">
             <div class="section__item section__item--wide">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "photo", "categoryLabel": "Photo", "image": "piscines", "alt": "Piscine en plein air vidée, en hiver", "title": "Le silence des piscines vides", "text": "Pendant trois hivers, Elio Marchand a photographié les piscines en plein air de Suisse romande, fermées et vidées...", "date": "2026-11-24", "dateLabel": "24 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-piscines.html", "category": "photo", "categoryLabel": "Photo", "image": "piscines", "alt": "Piscine en plein air vidée, en hiver", "title": "Le silence des piscines vides", "text": "Pendant trois hivers, Elio Marchand a photographié les piscines en plein air de Suisse romande, fermées et vidées...", "date": "2026-11-24", "dateLabel": "24 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
             </div>
             <div class="section__item">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "art", "categoryLabel": "Art", "image": "peindre", "alt": "Atelier de peinture avec chutes de toile, fonds de pots et pinceaux usés", "title": "Peindre avec ce qui reste", "text": "Chutes de toile, fonds de pots, pinceaux usés : la peintre genevoise Sacha Morand ne travaille qu’avec...", "date": "2026-11-24", "dateLabel": "24 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-peindre.html", "category": "art", "categoryLabel": "Art", "image": "peindre", "alt": "Pinceaux et boîtes de café remplies d’outils sur une table d’atelier, devant une toile colorée", "title": "Peindre avec ce qui reste", "text": "Chutes de toile, fonds de pots, pinceaux usés : la peintre genevoise Sacha Morand ne travaille qu’avec...", "date": "2026-11-24", "dateLabel": "24 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
             </div>
             <div class="section__item">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "musique", "categoryLabel": "Musique", "image": "eglises", "alt": "Violoncelle posé dans une église vide", "title": "Elle enregistre ses albums dans des églises vides", "text": "Une voix, un violoncelle, et l’écho de la pierre. La musicienne fribourgeoise Lou Berset...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Matéo Rossier", "read": "3 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-eglises.html", "category": "musique", "categoryLabel": "Musique", "image": "eglises", "alt": "Violoncelle posé dans une église vide", "title": "Elle enregistre ses albums dans des églises vides", "text": "Une voix, un violoncelle, et l’écho de la pierre. La musicienne fribourgeoise Lou Berset...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Matéo Rossier", "read": "3 min"}'></include>
             </div>
             <div class="section__item">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "interieur", "categoryLabel": "Intérieur", "image": "cuisine", "alt": "Grande table de cuisine en bois dans une maison romande", "title": "La cuisine est devenue la pièce principale", "text": "On y travaille, on y reçoit, on y passe la soirée. Chez trois jeunes familles romandes, la cuisine a avalé le salon. Grandes tables, îlots en pierre...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Emma Lisse", "read": "5 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-cuisine.html", "category": "interieur", "categoryLabel": "Intérieur", "image": "cuisine", "alt": "Grande table de cuisine en bois dans une maison romande", "title": "La cuisine est devenue la pièce principale", "text": "On y travaille, on y reçoit, on y passe la soirée. Chez trois jeunes familles romandes, la cuisine a avalé le salon. Grandes tables, îlots en pierre...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Emma Lisse", "read": "5 min"}'></include>
             </div>
             <div class="section__item">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "photo", "categoryLabel": "Photo", "image": "bus", "alt": "Passagers dans le dernier bus de la nuit à Fribourg", "title": "Les visages de la dernière ligne de bus", "text": "Chaque nuit, le dernier bus de Fribourg transporte des infirmières, des fêtard·es et des boulangers. Pendant six mois, le photographe Yanis Bulliard...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-bus.html", "category": "photo", "categoryLabel": "Photo", "image": "bus", "alt": "Homme vu de dos dans un bus, la nuit, face aux lumières de la ville", "title": "Les visages de la dernière ligne de bus", "text": "Chaque nuit, le dernier bus de Fribourg transporte des infirmières, des fêtard·es et des boulangers. Pendant six mois, le photographe Yanis Bulliard...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
             </div>
             <div class="section__item section__item--wide">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "culture", "categoryLabel": "Culture", "image": "theatre", "alt": "Comédiens jouant dans un salon devant quelques spectateurs", "title": "Le théâtre se joue maintenant dans les salons", "text": "Vingt spectateur·ices, un canapé en guise de scène, et des comédien·nes qui sonnent à la porte. Depuis un an, une troupe lausannoise joue chez l’habitant·e...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Inès Pittet", "read": "4 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-theatre.html", "category": "culture", "categoryLabel": "Culture", "image": "theatre", "alt": "Comédiens jouant dans un salon devant quelques spectateurs", "title": "Le théâtre se joue maintenant dans les salons", "text": "Vingt spectateur·ices, un canapé en guise de scène, et des comédien·nes qui sonnent à la porte. Depuis un an, une troupe lausannoise joue chez l’habitant·e...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Inès Pittet", "read": "4 min"}'></include>
             </div>
           </div>
         </section>
@@ -54,19 +47,19 @@
           <include src="components/section-head.html" locals='{"id":"interieur-titre","title":"Intérieur","href":"#"}'></include>
           <div class="section__body section__body--grid">
             <div class="section__item section__item--wide">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "interieur", "categoryLabel": "Intérieur", "image": "fromagerie", "alt": "Intérieur ouvert d’une ancienne fromagerie de village", "title": "Vivre dans une ancienne fromagerie", "text": "En Gruyère, un couple d’architectes a transformé une fromagerie de village en maison ouverte, sans effacer son passé.", "date": "2026-11-22", "dateLabel": "22 novembre 2026", "read": "4 min", "author": "Hugo Vuilleumier"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-fromagerie.html", "category": "interieur", "categoryLabel": "Intérieur", "image": "fromagerie", "alt": "Longue table en bois avec un vase d’épis séchés, près d’une grande fenêtre", "title": "Vivre dans une ancienne fromagerie", "text": "En Gruyère, un couple d’architectes a transformé une fromagerie de village en maison ouverte, sans effacer son passé.", "date": "2026-11-22", "dateLabel": "22 novembre 2026", "read": "4 min", "author": "Hugo Vuilleumier"}'></include>
             </div>
             <div class="section__item only-mobile">
-              <include src="components/card-compact.html" locals='{"href": "#", "category": "interieur", "categoryLabel": "Intérieur", "image": "cuisine", "alt": "Grande table de cuisine en bois", "title": "La cuisine est devenue la pièce principale", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
+              <include src="components/card-compact.html" locals='{"href": "article-cuisine.html", "category": "interieur", "categoryLabel": "Intérieur", "image": "cuisine", "alt": "Grande table de cuisine en bois", "title": "La cuisine est devenue la pièce principale", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
             </div>
             <div class="section__item only-mobile">
-              <include src="components/card-compact.html" locals='{"href": "#", "category": "interieur", "categoryLabel": "Intérieur", "image": "bibliotheque", "alt": "Chambre dans une ancienne salle de lecture", "title": "Dormir dans une ancienne bibliothèque", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
+              <include src="components/card-compact.html" locals='{"href": "article-bibliotheque.html", "category": "interieur", "categoryLabel": "Intérieur", "image": "bibliotheque", "alt": "Chambre dans une ancienne salle de lecture", "title": "Dormir dans une ancienne bibliothèque", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
             </div>
             <div class="section__item only-desktop">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "interieur", "categoryLabel": "Intérieur", "image": "cuisine", "alt": "Grande table de cuisine en bois dans une maison romande", "title": "La cuisine est devenue la pièce principale", "text": "On y travaille, on y reçoit, on y passe la soirée. Chez trois jeunes familles romandes, la cuisine a avalé le salon. Grandes tables, îlots en pierre...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Emma Lisse", "read": "5 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-cuisine.html", "category": "interieur", "categoryLabel": "Intérieur", "image": "cuisine", "alt": "Grande table de cuisine en bois dans une maison romande", "title": "La cuisine est devenue la pièce principale", "text": "On y travaille, on y reçoit, on y passe la soirée. Chez trois jeunes familles romandes, la cuisine a avalé le salon. Grandes tables, îlots en pierre...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Emma Lisse", "read": "5 min"}'></include>
             </div>
             <div class="section__item only-desktop">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "interieur", "categoryLabel": "Intérieur", "image": "bibliotheque", "alt": "Chambre installée dans une ancienne salle de lecture aux étagères de chêne", "title": "Dormir dans une ancienne bibliothèque", "text": "À Neuchâtel, un couple a transformé la salle de lecture d’une école fermée en appartement...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-bibliotheque.html", "category": "interieur", "categoryLabel": "Intérieur", "image": "bibliotheque", "alt": "Chambre installée dans une ancienne salle de lecture aux étagères de chêne", "title": "Dormir dans une ancienne bibliothèque", "text": "À Neuchâtel, un couple a transformé la salle de lecture d’une école fermée en appartement...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
             </div>
           </div>
         </section>
@@ -75,10 +68,10 @@
           <include src="components/section-head.html" locals='{"id":"photo-titre","title":"Photo","href":"#"}'></include>
           <div class="section__body section__body--grid">
             <div class="section__item section__item--wide">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "photo", "categoryLabel": "Photo", "image": "horlogers", "alt": "Gros plan macro sur les mains d’un horloger assemblant une montre", "title": "Les mains des derniers horlogers", "text": "Dans la vallée de Joux, quelques artisan·es assemblent encore des montres entièrement à la main. Pendant un an, Nora Golay a photographié leurs gestes de très près, au macro, sans jamais montrer un visage.", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-horlogers.html", "category": "photo", "categoryLabel": "Photo", "image": "horlogers", "alt": "Horloger à la loupe ajustant le mouvement d’une montre", "title": "Les mains des derniers horlogers", "text": "Dans la vallée de Joux, quelques artisan·es assemblent encore des montres entièrement à la main. Pendant un an, Nora Golay a photographié leurs gestes de très près, au macro, sans jamais montrer un visage.", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
             </div>
             <div class="section__item section__item--wide">
-              <include src="components/card-article.html" locals='{"href": "#", "category": "photo", "categoryLabel": "Photo", "image": "leman", "alt": "Le lac Léman vu depuis la rive de Vevey", "title": "Le Léman, une image par jour", "text": "Depuis le 1er janvier, le photographe Arno Berthoud plante sa chambre grand format au même endroit, sur la rive de Vevey, et prend une seule photo par jour...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
+              <include src="components/card-article.html" locals='{"href": "article-leman.html", "category": "photo", "categoryLabel": "Photo", "image": "leman", "alt": "Enfant marchant au bord du Léman, devant des bateaux amarrés et les montagnes", "title": "Le Léman, une image par jour", "text": "Depuis le 1er janvier, le photographe Arno Berthoud plante sa chambre grand format au même endroit, sur la rive de Vevey, et prend une seule photo par jour...", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "author": "Hugo Vuilleumier", "read": "5 min"}'></include>
             </div>
           </div>
         </section>
@@ -87,26 +80,26 @@
           <include src="components/section-head.html" locals='{"id":"art-titre","title":"Art","href":"#"}'></include>
           <div class="section__body section__body--grid">
             <div class="section__item">
-              <include src="components/card-media.html" locals='{"href": "#", "category": "art", "categoryLabel": "Art", "image": "ceramiste-serie", "alt": "Mains d’une céramiste façonnant une pièce dans son atelier", "badge": "SÉRIE · 8 photos", "title": "L’atelier d’une céramiste, en huit images", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "format": "Série · 8 photos"}'></include>
+              <include src="components/card-media.html" locals='{"href": "article-ceramiste.html", "category": "art", "categoryLabel": "Art", "image": "ceramiste-tour", "alt": "Vue plongeante sur les mains d’une céramiste façonnant un pot sur son tour", "badge": "SÉRIE · 8 photos", "title": "L’atelier d’une céramiste, en huit images", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "format": "Série · 8 photos"}'></include>
             </div>
             <div class="section__item only-desktop">
-              <include src="components/card-media.html" locals='{"href": "#", "category": "art", "categoryLabel": "Art", "image": "silos", "alt": "Silos à grain recouverts de fresques", "badge": "REPORTAGE · 24 photos", "title": "Des fresques sur les silos à grain", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "format": "Reportage · 24 photos"}'></include>
+              <include src="components/card-media.html" locals='{"href": "article-silos.html", "category": "art", "categoryLabel": "Art", "image": "silos", "alt": "Silos à grain peints de personnages et de motifs orange sous un ciel gris", "badge": "REPORTAGE · 24 photos", "title": "Des fresques sur les silos à grain", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "format": "Reportage · 24 photos"}'></include>
             </div>
             <div class="section__list">
               <div class="only-mobile">
-                <include src="components/card-compact.html" locals='{"href": "#", "category": "musique", "categoryLabel": "Musique", "image": "eglises-vignette", "alt": "Violoncelle posé dans une église vide", "title": "Elle enregistre ses albums dans des églises vides", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
+                <include src="components/card-compact.html" locals='{"href": "article-eglises.html", "category": "musique", "categoryLabel": "Musique", "image": "eglises", "alt": "Violoncelle posé dans une église vide", "title": "Elle enregistre ses albums dans des églises vides", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
               </div>
               <div class="only-mobile">
-                <include src="components/card-compact.html" locals='{"href": "#", "category": "photo", "categoryLabel": "Photo", "image": "bus-vignette", "alt": "Passagers dans le dernier bus de la nuit à Fribourg", "title": "Les visages de la dernière ligne de bus", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
+                <include src="components/card-compact.html" locals='{"href": "article-bus.html", "category": "photo", "categoryLabel": "Photo", "image": "bus", "alt": "Homme vu de dos dans un bus, la nuit, face aux lumières de la ville", "title": "Les visages de la dernière ligne de bus", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
               </div>
               <div class="only-desktop">
-                <include src="components/card-compact.html" locals='{"href": "#", "category": "art", "categoryLabel": "Art", "image": "broderie", "alt": "Broderie représentant une rivière", "title": "Elle brode les rivières", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
+                <include src="components/card-compact.html" locals='{"href": "article-broderie.html", "category": "art", "categoryLabel": "Art", "image": "broderie", "alt": "Broderie représentant une rivière", "title": "Elle brode les rivières", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
               </div>
               <div class="only-desktop">
-                <include src="components/card-compact.html" locals='{"href": "#", "category": "art", "categoryLabel": "Art", "image": "cabine", "alt": "Petite galerie d’art installée dans une cabine téléphonique", "title": "Une galerie dans une cabine téléphonique", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
+                <include src="components/card-compact.html" locals='{"href": "article-cabine.html", "category": "art", "categoryLabel": "Art", "image": "cabine", "alt": "Petite galerie d’art installée dans une cabine téléphonique", "title": "Une galerie dans une cabine téléphonique", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
               </div>
               <div class="only-desktop">
-                <include src="components/card-compact.html" locals='{"href": "#", "category": "art", "categoryLabel": "Art", "image": "neige", "alt": "Sculpture de neige en cours de réalisation", "title": "Sculpter la neige avant qu’elle fonde", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
+                <include src="components/card-compact.html" locals='{"href": "article-neige.html", "category": "art", "categoryLabel": "Art", "image": "neige", "alt": "Sculpture de neige en cours de réalisation", "title": "Sculpter la neige avant qu’elle fonde", "date": "2026-11-21", "dateLabel": "21 novembre 2026", "read": "5 min"}'></include>
               </div>
             </div>
           </div>

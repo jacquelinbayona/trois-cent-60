@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <include src="components/head.html" locals='{"title": "Le Léman, une image par jour — trois cent 60", "description": "Depuis le 1er janvier, le photographe Arno Berthoud plante sa chambre grand format au même endroit, sur la rive de Vevey, et prend une seule photo par jour.", "ogType": "article", "imageAlt": "Enfant marchant au bord du Léman, devant des bateaux amarrés et les montagnes"}'></include>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <include src="components/loader.html"></include>
+
+    <include src="components/header.html"></include>
+
+    <main class="page" id="contenu">
+      <article class="article page__stream">
+        <header class="article__header">
+          <h1 class="article__title">Le Léman, une image par jour</h1>
+          <div class="article__info">
+            <a class="tag tag--photo" href="index.html#photo">Photo</a>
+            <p class="article__meta"><time datetime="2026-11-21">21 novembre 2026</time> • Hugo Vuilleumier · Lecture : 5 min</p>
+          </div>
+        </header>
+
+        <figure class="article__figure">
+          <img class="article__image" src="images/articles/leman-480.webp" srcset="images/articles/leman-480.webp 480w, images/articles/leman-960.webp 960w" sizes="(min-width: 1200px) 728px, calc(100vw - 40px)" alt="Enfant marchant au bord du Léman, devant des bateaux amarrés et les montagnes" width="350" height="225" decoding="async" />
+        </figure>
+
+        <include src="components/share.html"></include>
+
+        <div class="article__body">
+          <p class="article__lead">Depuis le 1er janvier, le photographe Arno Berthoud plante sa chambre grand format au même endroit, sur la rive de Vevey, et prend une seule photo par jour.</p>
+          <p>Le cadre ne change jamais. Trois marques discrètes sur le quai indiquent où poser le trépied. Le reste appartient au lac, à la météo et à l’heure, qu’il choisit au dernier moment.</p>
+          <p>Une seule photo, sans deuxième essai. Si un bateau passe au mauvais instant ou si le brouillard avale les montagnes, c’est l’image du jour.</p>
+
+          <h2>La patience comme réglage</h2>
+          <p>Installer la chambre, mettre au point sous le voile noir, charger le plan-film : il faut un bon quart d’heure. Les passant·es s’arrêtent, posent des questions, reviennent. Certaines personnes connaissent désormais son horaire mieux que lui.</p>
+
+          <h2>Trois cent soixante-cinq lacs</h2>
+          <p class="article__note">Vues côte à côte, les images ne montrent plus un paysage mais un calendrier. Des semaines grises, un matin rose isolé, l’eau qui passe de l’ardoise au turquoise. La série se terminera le 31 décembre.</p>
+          <p class="article__note"><strong>Ce qu’on retient :</strong> Matériel : chambre grand format · Règle : un lieu, une image par jour · L’idée à voler : se fixer une contrainte assez petite pour la tenir un an.</p>
+        </div>
+      </article>
+
+      <include src="components/explore.html"></include>
+    </main>
+
+    <include src="components/footer.html"></include>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

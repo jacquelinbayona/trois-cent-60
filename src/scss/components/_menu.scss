@@ -75,53 +75,41 @@
   }
 }
 
-// Desktop : navigation déployée dans le header
+// Desktop : même panneau plein écran, rubriques en escalier sur une grille de 6 colonnes
 @include up("xl") {
   .menu {
-    position: static;
-    display: block;
-    padding: 0;
-    overflow: visible;
-    background: none;
-    transform: none;
-    visibility: visible;
-    transition: none;
+    padding: 168px var(--header-gutter) var(--space-8);
 
     &__list {
-      flex-direction: row;
-      gap: var(--space-8);
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 30px 10px;
+      width: min(100%, 1312px);
+      margin-inline: auto;
     }
 
     &__item {
       justify-content: flex-start;
-      padding-block: 0;
-      overflow: visible;
+      padding-block: 20px; // laisse la place aux accents (le mot dépasse sa ligne de 64 px)
     }
 
-    // « Home » est déjà le logo
-    &__item:first-child {
-      display: none;
+    // Home en colonne 1, Culture en 2, Photo en 3, etc.
+    @for $i from 1 through 8 {
+      &__item:nth-child(#{$i}) {
+        grid-column: #{$i} / -1;
+        grid-row: #{$i};
+      }
     }
 
     &__link {
-      @include t-ui;
-      text-transform: none;
-      color: var(--text-primary);
-      transform: none;
-      transition: none;
-
-      .header.is-open & {
-        transition-delay: 0s;
-      }
-
-      &:focus-visible {
-        outline-color: var(--brand-navy);
-      }
+      font-size: 112px;
+      white-space: nowrap;
+      transform: translateY(170%);
 
       &[aria-current="page"],
       &:hover {
-        text-decoration-thickness: 2px;
-        text-underline-offset: 6px;
+        text-decoration-thickness: 6px;
+        text-underline-offset: 10px;
       }
     }
   }

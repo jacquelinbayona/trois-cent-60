@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <include src="components/head.html" locals='{"title": "Une galerie dans une cabine téléphonique — trois cent 60", "description": "Moins d’un mètre carré, une ampoule et une nouvelle exposition chaque mois. La plus petite galerie du quartier ne ferme jamais.", "ogType": "article", "imageAlt": "Petite galerie d’art installée dans une cabine téléphonique"}'></include>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <include src="components/loader.html"></include>
+
+    <include src="components/header.html"></include>
+
+    <main class="page" id="contenu">
+      <article class="article page__stream">
+        <header class="article__header">
+          <h1 class="article__title">Une galerie dans une cabine téléphonique</h1>
+          <div class="article__info">
+            <a class="tag tag--art" href="index.html#art">Art</a>
+            <p class="article__meta"><time datetime="2026-11-21">21 novembre 2026</time> • La rédaction · Lecture : 5 min</p>
+          </div>
+        </header>
+
+        <figure class="article__figure">
+          <img class="article__image" src="images/articles/cabine-480.webp" srcset="images/articles/cabine-480.webp 480w, images/articles/cabine-960.webp 960w" sizes="(min-width: 1200px) 728px, calc(100vw - 40px)" alt="Petite galerie d’art installée dans une cabine téléphonique" width="350" height="225" decoding="async" />
+        </figure>
+
+        <include src="components/share.html"></include>
+
+        <div class="article__body">
+          <p class="article__lead">Moins d’un mètre carré, une ampoule et une nouvelle exposition chaque mois. La plus petite galerie du quartier ne ferme jamais.</p>
+          <p>La cabine ne servait plus à personne. Un collectif de voisin·es a obtenu l’autorisation de la reprendre, l’a repeinte et y a fixé deux étagères à la place du combiné.</p>
+          <p>Les artistes s’inscrivent sur une liste affichée à la boulangerie. Aucune sélection sévère : il faut surtout que l’œuvre tienne dans la cabine et supporte le froid.</p>
+
+          <h2>Un vernissage sur le trottoir</h2>
+          <p>Le premier vendredi du mois, on sert du sirop et du vin chaud devant la porte vitrée. Une seule personne entre à la fois, les autres attendent et commentent à travers la vitre.</p>
+
+          <h2>Voir sans le vouloir</h2>
+          <p class="article__note">La force du lieu, c’est le passage. Des gens qui n’iraient jamais dans une galerie s’arrêtent en sortant le chien. Certains reviennent chaque mois, juste pour vérifier ce qui a changé.</p>
+          <p class="article__note"><strong>Ce qu’on retient :</strong> Format : moins de 1 m² · Rythme : une exposition par mois · L’idée à voler : réutiliser un mobilier urbain délaissé.</p>
+        </div>
+      </article>
+
+      <include src="components/explore.html"></include>
+    </main>
+
+    <include src="components/footer.html"></include>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

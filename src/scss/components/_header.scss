@@ -54,20 +54,4 @@
   &__toggle:focus-visible {
     outline-color: currentcolor;
   }
-
-  // Desktop : la place permet de déployer le menu, plus de bouton
-  @include up("xl") {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-inline: var(--header-gutter);
-
-    &__bar {
-      padding-inline: 0;
-    }
-
-    &__toggle {
-      display: none;
-    }
-  }
 }

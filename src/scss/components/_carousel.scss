@@ -1,0 +1,77 @@
+@use "../abstracts" as *;
+
+// Carrousel de la homepage : défilement automatique, chaque slide est un lien
+.carousel {
+  overflow: hidden;
+  overflow: clip;
+  height: 75vh;
+  height: 75svh;
+  min-height: 420px;
+
+  &__track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  &__slide {
+    position: relative;
+    display: flex;
+    flex: 0 0 100%;
+    align-items: flex-end;
+    min-width: 0;
+    color: var(--surface-card);
+    background: var(--brand-navy);
+
+    // Dégradé pour garder le texte lisible sur la photo
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent 40%, rgb(0 0 0 / 75%));
+    }
+
+    &:focus-visible {
+      outline-color: var(--surface-card);
+      outline-offset: -8px;
+    }
+  }
+
+  &__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+    padding: var(--space-8) var(--page-gutter);
+  }
+
+  &__title {
+    @include t-article-title;
+  }
+
+  &__cta {
+    @include t-ui;
+  }
+
+  @include up("xl") {
+    &__content {
+      padding-block: var(--space-16);
+    }
+
+    &__title {
+      max-width: 18ch;
+      font-size: 64px;
+      line-height: 64px;
+    }
+  }
+}

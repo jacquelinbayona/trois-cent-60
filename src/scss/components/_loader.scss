@@ -1,0 +1,78 @@
+@use "../abstracts" as *;
+
+// Page de chargement : compteur 0 → 100 %, puis un panneau vert recouvre l'écran et remonte en révélant la page.
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-paper);
+  color: var(--brand-forest);
+
+  .is-loading & {
+    display: flex;
+  }
+
+  // Sortie : tout le calque remonte
+  &.is-leaving {
+    transform: translateY(-100%);
+    transition: transform 800ms var(--menu-ease);
+  }
+
+  &__content {
+    transition: opacity 300ms ease;
+  }
+
+  &.is-covering &__content {
+    opacity: 0;
+  }
+
+  &__count {
+    display: flex;
+    align-items: baseline;
+    font-family: var(--font-serif);
+    font-size: clamp(96px, 28vw, 120px);
+    font-weight: 500;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+
+    @include up("xl") {
+      font-size: 200px;
+    }
+  }
+
+  &__percent {
+    margin-left: 0.05em;
+    font-size: 0.5em;
+  }
+
+  // Panneau vert : monte depuis le bas pour recouvrir l'écran
+  &__panel {
+    position: absolute;
+    inset: 0;
+    background: var(--brand-forest);
+    transform: translateY(100%);
+  }
+
+  &.is-covering &__panel {
+    transform: none;
+    transition: transform 700ms var(--menu-ease);
+  }
+}
+
+// Pendant le chargement, la page ne défile pas
+.is-loading {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader {
+    display: none !important;
+  }
+
+  .is-loading {
+    overflow: auto;
+  }
+}

@@ -15,4 +15,14 @@
 <meta property="og:image:alt" content="{{ imageAlt }}" />
 <meta name="twitter:card" content="summary_large_image" />
 
+<!-- Page de chargement : affichée une seule fois par session -->
+<script>
+  try {
+    if (!sessionStorage.getItem("tc60-loaded")) document.documentElement.classList.add("is-loading");
+  } catch (e) {
+    document.documentElement.classList.add("is-loading");
+  }
+</script>
+<noscript><style>.loader { display: none !important; } html { overflow: auto !important; }</style></noscript>
+
 <link rel="stylesheet" href="scss/main.scss" />

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <include src="components/head.html" locals='{"title": "Pourquoi les zines reviennent sur nos écrans — trois cent 60", "description": "Photocopie, agrafes, puis scan : le papier fait un détour par le numérique. Les zines circulent à nouveau, des tables de salons aux fils d’actualité.", "ogType": "article", "imageAlt": "Zine aux pages colorées feuilleté à la main"}'></include>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <include src="components/loader.html"></include>
+
+    <include src="components/header.html"></include>
+
+    <main class="page" id="contenu">
+      <article class="article page__stream">
+        <header class="article__header">
+          <h1 class="article__title">Pourquoi les zines reviennent sur nos écrans</h1>
+          <div class="article__info">
+            <a class="tag tag--art" href="index.html#art">Art</a>
+            <p class="article__meta"><time datetime="2026-11-20">20 novembre 2026</time> • La rédaction · Lecture : 5 min</p>
+          </div>
+        </header>
+
+        <figure class="article__figure">
+          <img class="article__image" src="images/articles/eglises-vignette-480.webp" srcset="images/articles/eglises-vignette-480.webp 480w, images/articles/eglises-vignette-960.webp 960w" sizes="(min-width: 1200px) 728px, calc(100vw - 40px)" alt="Zine aux pages colorées feuilleté à la main" width="350" height="225" decoding="async" />
+        </figure>
+
+        <include src="components/share.html"></include>
+
+        <div class="article__body">
+          <p class="article__lead">Photocopie, agrafes, puis scan : le papier fait un détour par le numérique. Les zines circulent à nouveau, des tables de salons aux fils d’actualité.</p>
+          <p>Un zine tient en quelques feuilles pliées. On y colle, on y écrit, on photocopie à vingt exemplaires. Personne ne valide le contenu, et les fautes restent parfois.</p>
+          <p>Cette liberté attire une génération qui a grandi avec des mises en page calibrées et des outils qui proposent tous les mêmes modèles.</p>
+
+          <h2>Du papier à l’écran</h2>
+          <p>Beaucoup d’auteur·ices scannent leurs pages et les partagent en ligne, avec les ombres des plis et les marques de ruban adhésif. L’image numérique garde la trace de la main, et c’est précisément ce qui plaît.</p>
+
+          <h2>Un objet qu’on se passe</h2>
+          <p class="article__note">En ligne, on découvre. En vrai, on échange : dans les librairies indépendantes, les bibliothèques et les petits salons, un zine s’achète quelques francs ou se troque contre un autre.</p>
+          <p class="article__note"><strong>Ce qu’on retient :</strong> Palette : fluo, noir photocopie · Matières : papier recyclé, agrafes · L’idée à voler : publier huit pages avec une seule feuille A4 pliée.</p>
+        </div>
+      </article>
+
+      <include src="components/explore.html"></include>
+    </main>
+
+    <include src="components/footer.html"></include>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

@@ -22,19 +22,6 @@ export function initMenu() {
     menu.inert = !open;
   };
 
-  // Desktop : le menu est déployé dans le header, il doit rester accessible en permanence
-  const desktop = window.matchMedia("(min-width: 1200px)");
-  const syncDesktop = () => {
-    if (desktop.matches) {
-      setOpen(false);
-      menu.inert = false; // nav inline : toujours atteignable
-    } else {
-      setOpen(false); // retour en mobile : menu fermé et inerte
-    }
-  };
-  desktop.addEventListener("change", syncDesktop);
-  syncDesktop();
-
   toggle.addEventListener("click", () => {
     setOpen(toggle.getAttribute("aria-expanded") !== "true");
   });

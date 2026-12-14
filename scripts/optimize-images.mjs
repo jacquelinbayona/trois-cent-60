@@ -9,8 +9,9 @@ const OUT = "src/images/articles";
 const names = [
   "chalet", "piscines", "peindre", "eglises", "eglises-vignette", "cuisine", "bus",
   "bus-vignette", "theatre", "bibliotheque", "fromagerie", "horlogers", "leman",
-  "ceramiste", "ceramiste-serie", "silos", "broderie", "cabine", "neige", "decouverte-3",
+  "ceramiste-tour", "ceramiste-serie", "silos", "broderie", "cabine", "neige", "decouverte-3",
   "chalet-detail-1", "chalet-detail-2", "appartement-peint", "citronnier", "petit-espace",
+  "vinyle", "grands-meres",
 ];
 const widths = [480, 960];
 
