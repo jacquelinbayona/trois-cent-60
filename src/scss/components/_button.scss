@@ -22,6 +22,17 @@
     color: var(--surface-paper);
   }
 
+  // Bouton principal : fond bleu nuit, l'action la plus importante
+  &--primary {
+    background: var(--brand-navy);
+    color: var(--surface-paper);
+
+    &:hover {
+      border-color: var(--brand-forest);
+      background: var(--brand-forest);
+    }
+  }
+
   // Version compacte (actions facultatives, ex. partage) : largeur au contenu
   &--compact {
     flex: 1 1 auto;

@@ -6,6 +6,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-16);
+  container-type: inline-size;
 
   @include up("xl") {
     margin-top: calc(var(--space-16) * 2 - var(--space-8));
@@ -14,7 +15,9 @@
   &__bands {
     display: flex;
     gap: var(--space-2);
-    height: 35rem;
+    // largeur de la bande ouverte (6 parts sur 10), hauteur en 3:2 comme les photos
+    --gallery-open: calc((100cqi - 4 * var(--space-2)) * 0.6);
+    height: max(28rem, calc(var(--gallery-open) / 1.5));
   }
 
   &__band {
@@ -42,14 +45,14 @@
     position: absolute;
     top: 0;
     left: 50%;
-    width: 48rem;
+    width: var(--gallery-open);
     max-width: none;
     height: 100%;
     object-fit: cover;
     transform: translateX(-50%);
   }
 
-  // Voile sombre : fermée = voile léger partout, ouverte = voile renforcé en bas
+  // Voile vert (--brand-forest) : fermée = voile léger partout, ouverte = voile renforcé en bas
   // pour que le texte reste lisible sur la photo
   &__veil {
     position: absolute;
@@ -64,11 +67,11 @@
     }
 
     &::before {
-      background: linear-gradient(to top, rgba(0, 35, 68, 0.72) 0%, rgba(0, 35, 68, 0.03) 60%, rgba(0, 35, 68, 0.32) 100%);
+      background: linear-gradient(to top, rgba(46, 64, 42, 0.72) 0%, rgba(46, 64, 42, 0.03) 60%, rgba(46, 64, 42, 0.32) 100%);
     }
 
     &::after {
-      background: linear-gradient(to top, rgba(0, 35, 68, 0.82) 0%, rgba(0, 35, 68, 0.5) 35%, rgba(0, 35, 68, 0.05) 100%);
+      background: linear-gradient(to top, rgba(46, 64, 42, 0.82) 0%, rgba(46, 64, 42, 0.5) 35%, rgba(46, 64, 42, 0.05) 100%);
       opacity: 0;
     }
   }
@@ -126,7 +129,7 @@
     flex-direction: column;
     align-items: flex-start;
     gap: var(--space-3);
-    width: 48rem;
+    width: var(--gallery-open);
     padding: 0 var(--space-6) var(--space-6);
     visibility: hidden;
     opacity: 0;
