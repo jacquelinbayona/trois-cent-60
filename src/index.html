@@ -13,6 +13,8 @@
     <main class="page" id="contenu">
       <h1 class="visually-hidden">trois cent 60, média indépendant : culture, intérieurs et image</h1>
 
+      <!-- Changement par rapport à la maquette : j'ai transformé le hero en slider,
+           pour ne pas avoir une image fixe et inciter davantage à cliquer. -->
       <include src="components/carousel.html"></include>
 
       <div class="page__stream">
@@ -105,6 +107,7 @@
           </div>
         </section>
 
+        <!-- J'ai ajouté la balise Culture pour les avoir toutes, par souci de cohérence. -->
         <section class="section" id="culture" aria-labelledby="culture-titre">
           <include src="components/section-head.html" locals='{"id":"culture-titre","title":"Culture","href":"#"}'></include>
           <div class="section__body section__body--grid">
